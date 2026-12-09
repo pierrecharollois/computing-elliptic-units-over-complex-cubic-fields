@@ -10,7 +10,7 @@ Given a smoothing ideal a, a generator b of the narrow ray classgroup together w
 The evaluation rests on the summation formula of Felder–Varchenko for log Γ(z, τ, σ), whose convergence is slow when τ and σ are close to the real axis.
 This is the main bottleneck, the other being the length `s` of the finite product of the elliptic Gamma values.  These are the two reasons the  implementation looks for   τ and σ away from the real axis, and wedges of small width 's'  before evaluating.
 
-Two independent implementations are provided: a SageMath implementation, with a certified truncation bound, and a GP/PARI 2.15.2 implementation, faster but working to an empirical accuracy contract. The field K = Q(∛2) is run in both, and the two agree.
+Two independent implementations are provided: a SageMath v9.5  implementation, with a certified truncation bound, and a GP/PARI 2.13.3 implementation, faster but working to an empirical accuracy contract. The field K = Q(∛2) is run in both, and the two agree.
 
 ## Results
 
