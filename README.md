@@ -77,7 +77,7 @@ $ gp -q setup23bis.gp        # four classes, disc  -23, BCG §5.4
 
 Precision is set by `TARGETDIGITS` at the top of each setup file, 25 by default; raise it to 1000 to reproduce the tables. Each run prints the invariant of the class f, locates that invariant among the roots of the polynomial of the paper (the sextic of §5.3, the quartic of §5.4).
 
-At 1000 digits the  class of disc −108 take a few seconds. The wedgeo of disc −23 is wider, and its class runs for few minutes. 
+At 1000 digits the  class of discr. −108 take a few seconds. The wedge of of discr. −23 is wider, and its class runs for few minutes. 
 
 ## Contributors
 
