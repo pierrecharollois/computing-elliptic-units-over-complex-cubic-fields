@@ -25,8 +25,8 @@ The examples covered are the following.
 | `cubic_field_K_cube_root_3.sage` | `β^3 = 3` | −243 = −3⁵ | 1 | the ideal of norm 3 | norm 5, then norm 2 | Z/2 | §5.1 |
 | `cubic_field_K_cube_root_2.sage` | `β^3 = 2` | −108 = −2²·3³ | 1 | (3) | norm 5 | Z/6, gen. (β) | §5.3 |
 | `cubic_field_K_cube_root_2_f5.sage` | `β^3 = 2` | −108 = −2²·3³ | 1 | (5) | norm 11 | Z/12, gen. (β) | §5.3 |
-| `setup108.gp` | `β^3 = 2` | −108 | 1 | (3) | norm 5 | Z/6, gen. (β) | §5.3 |
-| `setup23c.gp` | `β^3 - β + 1 = 0` | −23 | 1 | (5) | norm 7 | Z/4, gen. (2) | §5.4 |
+| `setup108bis.gp` | `β^3 = 2` | −108 | 1 | (3) | norm 5 | Z/6, gen. (β) | §5.3 |
+| `setup23bis.gp` | `β^3 - β + 1 = 0` | −23 | 1 | (5) | norm 7 | Z/4, gen. (2) | §5.4 |
 
 The first one is Dasgupta's original example, the complex cubic field of smallest discriminant with class number 3; the second is the example of the introduction of the paper. The field of discriminant −108 (Ren–Sczech §4.1) is treated by both implementations, which is how they are cross-checked. The field of minimal discriminant −23 (Ren–Sczech §4.2) is treated in GP/PARI only.
 
