@@ -71,8 +71,8 @@ The working precision `prec`, 3400 bits by default, is set at the top of `BCG_cu
 `Baby_step_GammaFelder33.gp` evaluates the elliptic gamma function itself, through SL₃(Z) moves and theta cocycle factors; its public interface is `lessnaifGamma(z, TAU, SIGMA, BBd, BDterm)`. The files `setup108.gp` and `setup23c.gp` each set up one example and run all of its narrow ray classes. The three files must sit in the same directory, and the setup scripts are meant to be run directly:
 
 ```
-$ gp -q setup108.gp        # six classes, disc -108, BCG §5.3
-$ gp -q setup23c.gp        # four classes, disc  -23, BCG §5.4
+$ gp -q setup108bis.gp        # six classes, disc -108, BCG §5.3
+$ gp -q setup23bis.gp        # four classes, disc  -23, BCG §5.4
 ```
 
 Precision is set by `TARGETDIGITS` at the top of each setup file, 25 by default; raise it to 1000 to reproduce the tables. Each run prints the wedge data and the invariant of every class, locates that invariant among the roots of the polynomial of the paper (the sextic of §5.3, the quartic of §5.4), and writes it to `invariant_disc-108_class<k>.txt`. `runclass(k)` runs a single class.
